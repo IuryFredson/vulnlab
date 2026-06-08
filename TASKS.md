@@ -11,6 +11,12 @@
 
 ## Pending
 
+- Re-authenticate GitHub CLI before pushing:
+
+```bash
+gh auth login -h github.com
+```
+
 - Create GitHub repository when authenticated network access is available:
 
 ```bash
