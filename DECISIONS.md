@@ -18,3 +18,7 @@ Keep all labs local, controlled, and educational. Vulnerable examples are intent
 ## 2026-06-08: Authorization Lab Simplification
 
 The JWT/Auth MVP models the common mistake of trusting client-provided authorization claims, but the secure path resolves privileges from server-side data. This keeps the lesson clear without adding a full identity provider to the MVP.
+
+## 2026-06-08: Local PostgreSQL Port
+
+Publish PostgreSQL on host port `5433` while the container still listens on `5432`. This avoids conflicts with developer machines that already run PostgreSQL locally.

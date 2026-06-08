@@ -52,7 +52,7 @@ Default URLs:
 
 - API: `http://localhost:8080`
 - Web: `http://localhost:5173`
-- PostgreSQL: `localhost:5432`
+- PostgreSQL: `localhost:5433`
 
 ## Lab Modules
 

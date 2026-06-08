@@ -2,7 +2,7 @@ spring:
   application:
     name: vulnlab-api
   datasource:
-    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/vulnlab}
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5433/vulnlab}
     username: ${DATABASE_USERNAME:vulnlab}
     password: ${DATABASE_PASSWORD:vulnlab}
   sql:
