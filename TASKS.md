@@ -8,22 +8,12 @@
 - Added local Docker Compose database.
 - Added backend mitigation tests.
 - Added README, SPEC, TASKS, and DECISIONS documentation.
+- Created GitHub repository `IuryFredson/vulnlab`.
+- Pushed `feature/vulnlab-mvp` to GitHub.
 
 ## Pending
 
-- Re-authenticate GitHub CLI before pushing:
-
-```bash
-gh auth login -h github.com
-```
-
-- Create GitHub repository when authenticated network access is available:
-
-```bash
-gh repo create IuryFredson/vulnlab --public --source . --remote origin --push
-```
-
-- Open a pull request after pushing `feature/vulnlab-mvp`:
+- Open a pull request for `feature/vulnlab-mvp`:
 
 ```bash
 gh pr create --fill
