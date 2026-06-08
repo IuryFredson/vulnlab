@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+.DS_Store
+
+apps/api/target/
+apps/api/.mvn/wrapper/maven-wrapper.jar
+
+apps/web/node_modules/
+apps/web/dist/
+
+.env
+*.log
